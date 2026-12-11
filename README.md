@@ -1,4 +1,5 @@
 # API Management Platform
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
 A full-stack API gateway: client onboarding, hashed API-key authentication, Redis-backed rate limiting, request logging and analytics, and a reverse proxy that forwards authenticated traffic to a client's real backend — plus a React dashboard to manage it all.
 
@@ -102,4 +103,12 @@ All routes under `/proxy` and `/analytics` require an `X-API-Key` header.
 
 ## Project status
 
-Actively built as a portfolio project — see the [systems design doc](ARCHITECTURE.md#whats-not-yet-built) for what's implemented versus the target production architecture.
+Actively maintained. See the [systems design doc](ARCHITECTURE.md#whats-not-yet-built) for what is implemented versus the target production architecture.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). To report a security issue, see [SECURITY.md](SECURITY.md).
+
+## License
+
+Licensed under the Apache License 2.0. See [LICENSE](LICENSE).
